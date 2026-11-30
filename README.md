@@ -2,6 +2,8 @@
 
 A private, low-screen-time companion for a Year 5 journey alongside AE Tuition's FGP36 classroom course. The app organises the year, gives one short mostly-off-screen mission a day, records homework and assessment evidence, and keeps target-school decisions visible without pretending to predict admission.
 
+[**Open Grammar Journey**](https://sahirvhora.github.io/11plus-prep/)
+
 ## Family workflow
 
 - **Today:** one eight-to-ten-minute English, maths, verbal-reasoning or non-verbal-reasoning mission. The activity moves away from the screen after three clear instructions and ends with a simple confidence check.
